@@ -5,20 +5,21 @@
 ## kateki (Android app)
 Calorie and macro tracker: the AI splits the meal, the numbers come from food tables.
 - Source: https://github.com/antomanc/kateki
+- Latest release: v0.1.0 (2026-12-06), https://github.com/antomanc/kateki/releases/latest
 - 0 downloads, 1 stars
 
 ## ameki (Android app)
 Weather for your home screen: Material You widgets, Open-Meteo, no Google services.
 - Source: https://github.com/antomanc/ameki
 - Latest release: v0.3.0 (2026-11-19), https://github.com/antomanc/ameki/releases/latest
-- 24 downloads, 2 stars
+- 31 downloads, 2 stars
 
 ## tameki (Android app)
 Expenses and subscriptions, offline: shows what is left to spend and what to cut.
 - Source: https://github.com/antomanc/tameki
 - Website: https://antomanc.github.io/tameki/
 - Latest release: v0.3.0 (2026-12-06), https://github.com/antomanc/tameki/releases/latest
-- 19 downloads, 2 stars
+- 20 downloads, 2 stars
 
 ## TrainerBridge (ESP32 firmware)
 Use Zwift or MyWhoosh and a Garmin on the same single-connection smart trainer.
@@ -40,6 +41,7 @@ Xiaomi Mi Scale weight into Garmin Connect, no phone needed.
 ## simple-calorie-tracker (Android app (retired))
 The predecessor of Kateki.
 - Source: https://github.com/antomanc/simple-calorie-tracker
+- Website: https://github.com/antomanc/kateki
 - Latest release: v1.2.0 (2025-01-21), https://github.com/antomanc/simple-calorie-tracker/releases/latest
 - 667 downloads, 39 stars
 

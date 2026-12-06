@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T13:12:41.472Z",
+  "generated": "2026-12-06T13:30:28.808Z",
   "owner": "antomanc",
   "repos": [
     {
@@ -12,8 +12,18 @@
       "stars": 1,
       "forks": 0,
       "downloads": 0,
-      "latest": null,
-      "releases": []
+      "latest": {
+        "tag": "v0.1.0",
+        "date": "2026-12-06"
+      },
+      "releases": [
+        {
+          "tag": "v0.1.0",
+          "date": "2026-12-06",
+          "prerelease": true,
+          "downloads": 0
+        }
+      ]
     },
     {
       "name": "ameki",
@@ -24,7 +34,7 @@
       "archived": false,
       "stars": 2,
       "forks": 1,
-      "downloads": 24,
+      "downloads": 31,
       "latest": {
         "tag": "v0.3.0",
         "date": "2026-11-19"
@@ -34,31 +44,31 @@
           "tag": "v0.3.0",
           "date": "2026-11-19",
           "prerelease": false,
-          "downloads": 5
+          "downloads": 8
         },
         {
           "tag": "v0.2.2",
           "date": "2026-11-17",
           "prerelease": false,
-          "downloads": 3
+          "downloads": 4
         },
         {
           "tag": "v0.2.1",
           "date": "2026-11-15",
           "prerelease": false,
-          "downloads": 9
+          "downloads": 10
         },
         {
           "tag": "v0.2.0",
           "date": "2026-11-15",
           "prerelease": false,
-          "downloads": 3
+          "downloads": 4
         },
         {
           "tag": "v0.1.0",
           "date": "2026-11-14",
           "prerelease": false,
-          "downloads": 4
+          "downloads": 5
         }
       ]
     },
@@ -71,7 +81,7 @@
       "archived": false,
       "stars": 2,
       "forks": 2,
-      "downloads": 19,
+      "downloads": 20,
       "latest": {
         "tag": "v0.3.0",
         "date": "2026-12-06"
@@ -81,7 +91,7 @@
           "tag": "v0.3.0",
           "date": "2026-12-06",
           "prerelease": true,
-          "downloads": 1
+          "downloads": 2
         },
         {
           "tag": "v0.2.0",
@@ -163,7 +173,7 @@
       "kind": "Android app (retired)",
       "tagline": "The predecessor of Kateki.",
       "url": "https://github.com/antomanc/simple-calorie-tracker",
-      "homepage": null,
+      "homepage": "https://github.com/antomanc/kateki",
       "archived": false,
       "stars": 39,
       "forks": 9,
