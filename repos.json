@@ -1,0 +1,9 @@
+[
+  { "name": "kateki", "kind": "Android app", "tagline": "Calorie and macro tracker: the AI splits the meal, the numbers come from food tables." },
+  { "name": "ameki", "kind": "Android app", "tagline": "Weather for your home screen: Material You widgets, Open-Meteo, no Google services." },
+  { "name": "tameki", "kind": "Android app", "tagline": "Expenses and subscriptions, offline: shows what is left to spend and what to cut." },
+  { "name": "TrainerBridge", "kind": "ESP32 firmware", "tagline": "Use Zwift or MyWhoosh and a Garmin on the same single-connection smart trainer." },
+  { "name": "remote-dictation", "kind": "Android app", "tagline": "Offline push-to-talk dictation from the Fire TV remote." },
+  { "name": "scalebridge", "kind": "Docker service", "tagline": "Xiaomi Mi Scale weight into Garmin Connect, no phone needed." },
+  { "name": "simple-calorie-tracker", "kind": "Android app (retired)", "tagline": "The predecessor of Kateki." }
+]

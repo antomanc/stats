@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project stats · antomanc</title>
+<meta name="description" content="Live download and star counts for Antonio Mancini&#39;s open-source projects: kateki, ameki, tameki, TrainerBridge, remote-dictation, scalebridge, simple-calorie-tracker. Updated daily from the GitHub API.">
+<link rel="canonical" href="https://antomanc.github.io/stats/">
+<link rel="alternate" type="application/json" href="data/latest.json" title="Latest numbers (JSON)">
+<link rel="alternate" type="text/plain" href="llms.txt" title="Summary for AI agents">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Project stats · antomanc">
+<meta property="og:description" content="Live download and star counts for Antonio Mancini&#39;s open-source projects: kateki, ameki, tameki, TrainerBridge, remote-dictation, scalebridge, simple-calorie-tracker. Updated daily from the GitHub API.">
+<meta property="og:url" content="https://antomanc.github.io/stats/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Open-source projects by Antonio Mancini","url":"https://antomanc.github.io/stats/","dateModified":"2026-12-06","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"SoftwareApplication","name":"kateki","description":"Calorie and macro tracker: the AI splits the meal, the numbers come from food tables.","url":"https://github.com/antomanc/kateki","codeRepository":"https://github.com/antomanc/kateki","operatingSystem":"Android","applicationCategory":"MobileApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Person","name":"Antonio Mancini","url":"https://github.com/antomanc"}}},{"@type":"ListItem","position":2,"item":{"@type":"SoftwareApplication","name":"ameki","description":"Weather for your home screen: Material You widgets, Open-Meteo, no Google services.","url":"https://github.com/antomanc/ameki","codeRepository":"https://github.com/antomanc/ameki","operatingSystem":"Android","applicationCategory":"MobileApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Person","name":"Antonio Mancini","url":"https://github.com/antomanc"}}},{"@type":"ListItem","position":3,"item":{"@type":"SoftwareApplication","name":"tameki","description":"Expenses and subscriptions, offline: shows what is left to spend and what to cut.","url":"https://antomanc.github.io/tameki/","codeRepository":"https://github.com/antomanc/tameki","operatingSystem":"Android","applicationCategory":"MobileApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Person","name":"Antonio Mancini","url":"https://github.com/antomanc"}}},{"@type":"ListItem","position":4,"item":{"@type":"SoftwareSourceCode","name":"TrainerBridge","description":"Use Zwift or MyWhoosh and a Garmin on the same single-connection smart trainer.","url":"https://antomanc.github.io/TrainerBridge/","codeRepository":"https://github.com/antomanc/TrainerBridge","author":{"@type":"Person","name":"Antonio Mancini","url":"https://github.com/antomanc"}}},{"@type":"ListItem","position":5,"item":{"@type":"SoftwareApplication","name":"remote-dictation","description":"Offline push-to-talk dictation from the Fire TV remote.","url":"https://github.com/antomanc/remote-dictation","codeRepository":"https://github.com/antomanc/remote-dictation","operatingSystem":"Android","applicationCategory":"MobileApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Person","name":"Antonio Mancini","url":"https://github.com/antomanc"}}},{"@type":"ListItem","position":6,"item":{"@type":"SoftwareSourceCode","name":"scalebridge","description":"Xiaomi Mi Scale weight into Garmin Connect, no phone needed.","url":"https://github.com/antomanc/scalebridge","codeRepository":"https://github.com/antomanc/scalebridge","author":{"@type":"Person","name":"Antonio Mancini","url":"https://github.com/antomanc"}}},{"@type":"ListItem","position":7,"item":{"@type":"SoftwareApplication","name":"simple-calorie-tracker","description":"The predecessor of Kateki.","url":"https://github.com/antomanc/simple-calorie-tracker","codeRepository":"https://github.com/antomanc/simple-calorie-tracker","operatingSystem":"Android","applicationCategory":"MobileApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Person","name":"Antonio Mancini","url":"https://github.com/antomanc"}}}]}</script>
+<style>
+:root{--bg:#f7f6f2;--card:#fff;--fg:#1c1b18;--muted:#6b675e;--line:#e4e1d8;--accent:#2f6b3f;--accent-soft:#d9e8dc}
+@media (prefers-color-scheme:dark){:root{--bg:#121210;--card:#1b1b18;--fg:#ecebe6;--muted:#9d998e;--line:#2e2d29;--accent:#7cc08d;--accent-soft:#24382a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:1080px;margin:0 auto;padding:40px 16px 64px}
+h1{font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.1;margin:0 0 8px;letter-spacing:-.02em}
+.lede{color:var(--muted);max-width:60ch;margin:0 0 28px}
+.totals{display:flex;gap:32px;flex-wrap:wrap;margin:0 0 32px;padding:0}
+.totals div{display:flex;flex-direction:column}
+.totals dt,.nums dt{color:var(--muted);font-size:.8rem;text-transform:uppercase;letter-spacing:.06em}
+.totals dd{margin:0;font-size:2rem;font-weight:650;font-variant-numeric:tabular-nums}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column}
+.card header{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.card h2{margin:0;font-size:1.25rem}
+.card h2 a{color:inherit;text-decoration:none}
+.card h2 a:hover{color:var(--accent)}
+.card p{margin:8px 0}
+.kind{font-size:.75rem;color:var(--muted);white-space:nowrap}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}
+.nums dd{margin:0;font-size:1.3rem;font-weight:600;font-variant-numeric:tabular-nums}
+.nums small{display:block;font-size:.72rem;color:var(--muted);font-weight:400}
+h3{font-size:.8rem;color:var(--muted);font-weight:500;margin:14px 0 6px;text-transform:uppercase;letter-spacing:.06em}
+.spark{width:100%;height:56px}
+.spark polyline{fill:none;stroke:var(--accent);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.bars{list-style:none;margin:0;padding:0;display:grid;gap:4px;font-size:.8rem;font-variant-numeric:tabular-nums}
+.bars li{display:grid;grid-template-columns:72px 1fr 44px;gap:8px;align-items:center}
+.bars .tag{color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bars .bar{background:var(--accent-soft);border-radius:4px;height:10px;overflow:hidden}
+.bars .bar span{display:block;height:100%;background:var(--accent);border-radius:4px;min-width:2px}
+.bars .n{text-align:right}
+.links{margin-top:auto;padding-top:12px;font-size:.9rem}
+a{color:var(--accent)}
+.muted{color:var(--muted)}.small{font-size:.85rem}
+footer{margin-top:40px;color:var(--muted);font-size:.85rem}
+</style>
+</head>
+<body>
+<main>
+<h1>Project stats</h1>
+<p class="lede">Downloads and stars for the open-source apps and tools I build. Downloads are GitHub release asset downloads; installs through stores, Obtainium updates of the same file and the TrainerBridge web flasher are counted only when they fetch a release asset.</p>
+<dl class="totals">
+  <div><dt>Total downloads</dt><dd>714</dd></div>
+  <div><dt>Total stars</dt><dd>48</dd></div>
+  <div><dt>Projects</dt><dd>7</dd></div>
+</dl>
+<section class="grid">
+<article class="card" id="kateki">
+  <header><h2><a href="https://github.com/antomanc/kateki">kateki</a></h2><span class="kind">Android app</span></header>
+  <p>Calorie and macro tracker: the AI splits the meal, the numbers come from food tables.</p>
+  <dl class="nums">
+    <div><dt>Downloads</dt><dd>0</dd></div>
+    <div><dt>Stars</dt><dd>1</dd></div>
+    <div><dt>Latest</dt><dd>—</dd></div>
+  </dl>
+  <h3>Downloads over time</h3><p class="muted small">History starts 2026-12-06; the trend line appears after the second daily snapshot.</p>
+  <h3>Downloads per release</h3><p class="muted small">No releases yet.</p>
+  <p class="links"><a href="https://github.com/antomanc/kateki">Source</a></p>
+</article>
+<article class="card" id="ameki">
+  <header><h2><a href="https://github.com/antomanc/ameki">ameki</a></h2><span class="kind">Android app</span></header>
+  <p>Weather for your home screen: Material You widgets, Open-Meteo, no Google services.</p>
+  <dl class="nums">
+    <div><dt>Downloads</dt><dd>24</dd></div>
+    <div><dt>Stars</dt><dd>2</dd></div>
+    <div><dt>Latest</dt><dd>v0.3.0<small>2026-11-19</small></dd></div>
+  </dl>
+  <h3>Downloads over time</h3><p class="muted small">History starts 2026-12-06; the trend line appears after the second daily snapshot.</p>
+  <h3>Downloads per release</h3><ul class="bars"><li><span class="tag">v0.1.0</span><span class="bar"><span style="width:44.4%"></span></span><span class="n">4</span></li><li><span class="tag">v0.2.0</span><span class="bar"><span style="width:33.3%"></span></span><span class="n">3</span></li><li><span class="tag">v0.2.1</span><span class="bar"><span style="width:100.0%"></span></span><span class="n">9</span></li><li><span class="tag">v0.2.2</span><span class="bar"><span style="width:33.3%"></span></span><span class="n">3</span></li><li><span class="tag">v0.3.0</span><span class="bar"><span style="width:55.6%"></span></span><span class="n">5</span></li></ul>
+  <p class="links"><a href="https://github.com/antomanc/ameki">Source</a> · <a href="https://github.com/antomanc/ameki/releases/latest">Latest release</a></p>
+</article>
+<article class="card" id="tameki">
+  <header><h2><a href="https://github.com/antomanc/tameki">tameki</a></h2><span class="kind">Android app</span></header>
+  <p>Expenses and subscriptions, offline: shows what is left to spend and what to cut.</p>
+  <dl class="nums">
+    <div><dt>Downloads</dt><dd>19</dd></div>
+    <div><dt>Stars</dt><dd>2</dd></div>
+    <div><dt>Latest</dt><dd>v0.3.0<small>2026-12-06</small></dd></div>
+  </dl>
+  <h3>Downloads over time</h3><p class="muted small">History starts 2026-12-06; the trend line appears after the second daily snapshot.</p>
+  <h3>Downloads per release</h3><ul class="bars"><li><span class="tag">v0.1.0</span><span class="bar"><span style="width:66.7%"></span></span><span class="n">4</span></li><li><span class="tag">v0.1.1</span><span class="bar"><span style="width:33.3%"></span></span><span class="n">2</span></li><li><span class="tag">v0.1.2</span><span class="bar"><span style="width:100.0%"></span></span><span class="n">6</span></li><li><span class="tag">v0.2.0</span><span class="bar"><span style="width:100.0%"></span></span><span class="n">6</span></li><li><span class="tag">v0.3.0</span><span class="bar"><span style="width:16.7%"></span></span><span class="n">1</span></li></ul>
+  <p class="links"><a href="https://github.com/antomanc/tameki">Source</a> · <a href="https://github.com/antomanc/tameki/releases/latest">Latest release</a> · <a href="https://antomanc.github.io/tameki/">Website</a></p>
+</article>
+<article class="card" id="TrainerBridge">
+  <header><h2><a href="https://github.com/antomanc/TrainerBridge">TrainerBridge</a></h2><span class="kind">ESP32 firmware</span></header>
+  <p>Use Zwift or MyWhoosh and a Garmin on the same single-connection smart trainer.</p>
+  <dl class="nums">
+    <div><dt>Downloads</dt><dd>4</dd></div>
+    <div><dt>Stars</dt><dd>2</dd></div>
+    <div><dt>Latest</dt><dd>v0.1.0<small>2026-12-02</small></dd></div>
+  </dl>
+  <h3>Downloads over time</h3><p class="muted small">History starts 2026-12-06; the trend line appears after the second daily snapshot.</p>
+  <h3>Downloads per release</h3><ul class="bars"><li><span class="tag">v0.1.0</span><span class="bar"><span style="width:100.0%"></span></span><span class="n">4</span></li></ul>
+  <p class="links"><a href="https://github.com/antomanc/TrainerBridge">Source</a> · <a href="https://github.com/antomanc/TrainerBridge/releases/latest">Latest release</a> · <a href="https://antomanc.github.io/TrainerBridge/">Website</a></p>
+</article>
+<article class="card" id="remote-dictation">
+  <header><h2><a href="https://github.com/antomanc/remote-dictation">remote-dictation</a></h2><span class="kind">Android app</span></header>
+  <p>Offline push-to-talk dictation from the Fire TV remote.</p>
+  <dl class="nums">
+    <div><dt>Downloads</dt><dd>0</dd></div>
+    <div><dt>Stars</dt><dd>1</dd></div>
+    <div><dt>Latest</dt><dd>—</dd></div>
+  </dl>
+  <h3>Downloads over time</h3><p class="muted small">History starts 2026-12-06; the trend line appears after the second daily snapshot.</p>
+  <h3>Downloads per release</h3><p class="muted small">No releases yet.</p>
+  <p class="links"><a href="https://github.com/antomanc/remote-dictation">Source</a></p>
+</article>
+<article class="card" id="scalebridge">
+  <header><h2><a href="https://github.com/antomanc/scalebridge">scalebridge</a></h2><span class="kind">Docker service</span></header>
+  <p>Xiaomi Mi Scale weight into Garmin Connect, no phone needed.</p>
+  <dl class="nums">
+    <div><dt>Downloads</dt><dd>0</dd></div>
+    <div><dt>Stars</dt><dd>1</dd></div>
+    <div><dt>Latest</dt><dd>—</dd></div>
+  </dl>
+  <h3>Downloads over time</h3><p class="muted small">History starts 2026-12-06; the trend line appears after the second daily snapshot.</p>
+  <h3>Downloads per release</h3><p class="muted small">No releases yet.</p>
+  <p class="links"><a href="https://github.com/antomanc/scalebridge">Source</a></p>
+</article>
+<article class="card" id="simple-calorie-tracker">
+  <header><h2><a href="https://github.com/antomanc/simple-calorie-tracker">simple-calorie-tracker</a></h2><span class="kind">Android app (retired)</span></header>
+  <p>The predecessor of Kateki.</p>
+  <dl class="nums">
+    <div><dt>Downloads</dt><dd>667</dd></div>
+    <div><dt>Stars</dt><dd>39</dd></div>
+    <div><dt>Latest</dt><dd>v1.2.0<small>2025-01-21</small></dd></div>
+  </dl>
+  <h3>Downloads over time</h3><p class="muted small">History starts 2026-12-06; the trend line appears after the second daily snapshot.</p>
+  <h3>Downloads per release</h3><ul class="bars"><li><span class="tag">V1.0.0</span><span class="bar"><span style="width:0.8%"></span></span><span class="n">4</span></li><li><span class="tag">V1.1.0</span><span class="bar"><span style="width:28.0%"></span></span><span class="n">145</span></li><li><span class="tag">v1.2.0</span><span class="bar"><span style="width:100.0%"></span></span><span class="n">518</span></li></ul>
+  <p class="links"><a href="https://github.com/antomanc/simple-calorie-tracker">Source</a> · <a href="https://github.com/antomanc/simple-calorie-tracker/releases/latest">Latest release</a></p>
+</article>
+</section>
+<footer>Updated 2026-12-06 by a daily GitHub Action. Raw data: <a href="data/latest.json">latest.json</a> · <a href="data/history.json">history.json</a> · <a href="llms.txt">llms.txt</a> · <a href="https://github.com/antomanc/stats">source</a> · <a href="https://github.com/antomanc">github.com/antomanc</a></footer>
+</main>
+</body>
+</html>
