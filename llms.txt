@@ -1,32 +1,32 @@
 # Antonio Mancini's open-source projects
 
-> Free, open-source apps and tools by Antonio Mancini (github.com/antomanc). The Android apps are local-first: no account, no ads, no tracking. Numbers updated 2026-12-06.
+> Free, open-source apps and tools by Antonio Mancini (github.com/antomanc). The Android apps are local-first: no account, no ads, no tracking. Numbers updated 2026-12-07.
 
 ## kateki (Android app)
 Calorie and macro tracker: the AI splits the meal, the numbers come from food tables.
 - Source: https://github.com/antomanc/kateki
 - Latest release: v0.1.0 (2026-12-06), https://github.com/antomanc/kateki/releases/latest
-- 0 downloads, 1 stars
+- 7 downloads, 1 stars
 
 ## ameki (Android app)
 Weather for your home screen: Material You widgets, Open-Meteo, no Google services.
 - Source: https://github.com/antomanc/ameki
 - Latest release: v0.3.0 (2026-11-19), https://github.com/antomanc/ameki/releases/latest
-- 31 downloads, 2 stars
+- 32 downloads, 2 stars
 
 ## tameki (Android app)
 Expenses and subscriptions, offline: shows what is left to spend and what to cut.
 - Source: https://github.com/antomanc/tameki
 - Website: https://antomanc.github.io/tameki/
 - Latest release: v0.3.0 (2026-12-06), https://github.com/antomanc/tameki/releases/latest
-- 20 downloads, 2 stars
+- 24 downloads, 2 stars
 
 ## TrainerBridge (ESP32 firmware)
 Use Zwift or MyWhoosh and a Garmin on the same single-connection smart trainer.
 - Source: https://github.com/antomanc/TrainerBridge
 - Website: https://antomanc.github.io/TrainerBridge/
 - Latest release: v0.1.0 (2026-12-02), https://github.com/antomanc/TrainerBridge/releases/latest
-- 4 downloads, 2 stars
+- 5 downloads, 2 stars
 
 ## remote-dictation (Android app)
 Offline push-to-talk dictation from the Fire TV remote.
