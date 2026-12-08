@@ -11,6 +11,12 @@
    "stars": 1,
    "forks": 0,
    "downloads": 7
+  },
+  {
+   "date": "2026-12-08",
+   "stars": 1,
+   "forks": 0,
+   "downloads": 23
   }
  ],
  "ameki": [
@@ -25,6 +31,12 @@
    "stars": 2,
    "forks": 1,
    "downloads": 32
+  },
+  {
+   "date": "2026-12-08",
+   "stars": 2,
+   "forks": 1,
+   "downloads": 33
   }
  ],
  "tameki": [
@@ -36,6 +48,12 @@
   },
   {
    "date": "2026-12-07",
+   "stars": 2,
+   "forks": 2,
+   "downloads": 24
+  },
+  {
+   "date": "2026-12-08",
    "stars": 2,
    "forks": 2,
    "downloads": 24
@@ -53,6 +71,12 @@
    "stars": 2,
    "forks": 0,
    "downloads": 5
+  },
+  {
+   "date": "2026-12-08",
+   "stars": 2,
+   "forks": 0,
+   "downloads": 5
   }
  ],
  "remote-dictation": [
@@ -64,6 +88,12 @@
   },
   {
    "date": "2026-12-07",
+   "stars": 1,
+   "forks": 0,
+   "downloads": 0
+  },
+  {
+   "date": "2026-12-08",
    "stars": 1,
    "forks": 0,
    "downloads": 0
@@ -81,6 +111,12 @@
    "stars": 1,
    "forks": 0,
    "downloads": 0
+  },
+  {
+   "date": "2026-12-08",
+   "stars": 1,
+   "forks": 0,
+   "downloads": 0
   }
  ],
  "simple-calorie-tracker": [
@@ -92,6 +128,12 @@
   },
   {
    "date": "2026-12-07",
+   "stars": 39,
+   "forks": 9,
+   "downloads": 667
+  },
+  {
+   "date": "2026-12-08",
    "stars": 39,
    "forks": 9,
    "downloads": 667
