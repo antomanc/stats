@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T16:47:55.402Z",
+  "generated": "2026-12-09T19:00:21.387Z",
   "owner": "antomanc",
   "repos": [
     {
@@ -11,12 +11,36 @@
       "archived": false,
       "stars": 1,
       "forks": 0,
-      "downloads": 23,
+      "downloads": 33,
       "latest": {
-        "tag": "v0.4.0",
-        "date": "2026-12-08"
+        "tag": "v1.0.0",
+        "date": "2026-12-09"
       },
       "releases": [
+        {
+          "tag": "v1.0.0",
+          "date": "2026-12-09",
+          "prerelease": false,
+          "downloads": 3
+        },
+        {
+          "tag": "v0.6.0",
+          "date": "2026-12-09",
+          "prerelease": true,
+          "downloads": 2
+        },
+        {
+          "tag": "v0.5.1",
+          "date": "2026-12-08",
+          "prerelease": true,
+          "downloads": 3
+        },
+        {
+          "tag": "v0.5.0",
+          "date": "2026-12-08",
+          "prerelease": true,
+          "downloads": 2
+        },
         {
           "tag": "v0.4.0",
           "date": "2026-12-08",
@@ -58,7 +82,7 @@
       "archived": false,
       "stars": 2,
       "forks": 1,
-      "downloads": 33,
+      "downloads": 45,
       "latest": {
         "tag": "v0.3.0",
         "date": "2026-11-19"
@@ -68,19 +92,19 @@
           "tag": "v0.3.0",
           "date": "2026-11-19",
           "prerelease": false,
-          "downloads": 10
+          "downloads": 12
         },
         {
           "tag": "v0.2.2",
           "date": "2026-11-17",
           "prerelease": false,
-          "downloads": 4
+          "downloads": 7
         },
         {
           "tag": "v0.2.1",
           "date": "2026-11-15",
           "prerelease": false,
-          "downloads": 10
+          "downloads": 13
         },
         {
           "tag": "v0.2.0",
@@ -92,7 +116,7 @@
           "tag": "v0.1.0",
           "date": "2026-11-14",
           "prerelease": false,
-          "downloads": 5
+          "downloads": 9
         }
       ]
     },
@@ -105,7 +129,7 @@
       "archived": false,
       "stars": 2,
       "forks": 2,
-      "downloads": 24,
+      "downloads": 26,
       "latest": {
         "tag": "v0.3.0",
         "date": "2026-12-06"
@@ -115,7 +139,7 @@
           "tag": "v0.3.0",
           "date": "2026-12-06",
           "prerelease": false,
-          "downloads": 3
+          "downloads": 5
         },
         {
           "tag": "v0.2.0",
@@ -151,7 +175,7 @@
       "homepage": "https://antomanc.github.io/TrainerBridge/",
       "archived": false,
       "stars": 2,
-      "forks": 0,
+      "forks": 1,
       "downloads": 5,
       "latest": {
         "tag": "v0.1.0",
