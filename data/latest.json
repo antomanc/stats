@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T20:56:47.507Z",
+  "generated": "2026-12-11T22:01:05.176Z",
   "owner": "antomanc",
   "repos": [
     {
@@ -7,16 +7,34 @@
       "kind": "Android app",
       "tagline": "Calorie and macro tracker: the AI splits the meal, the numbers come from food tables.",
       "url": "https://github.com/antomanc/kateki",
-      "homepage": null,
+      "homepage": "https://kateki.antomanc.com",
       "archived": false,
       "stars": 1,
       "forks": 0,
-      "downloads": 42,
+      "downloads": 61,
       "latest": {
-        "tag": "v1.2.0",
-        "date": "2026-12-10"
+        "tag": "v1.3.2",
+        "date": "2026-12-11"
       },
       "releases": [
+        {
+          "tag": "v1.3.2",
+          "date": "2026-12-11",
+          "prerelease": false,
+          "downloads": 8
+        },
+        {
+          "tag": "v1.3.1",
+          "date": "2026-12-11",
+          "prerelease": false,
+          "downloads": 7
+        },
+        {
+          "tag": "v1.3.0",
+          "date": "2026-12-10",
+          "prerelease": false,
+          "downloads": 4
+        },
         {
           "tag": "v1.2.0",
           "date": "2026-12-10",
@@ -100,7 +118,7 @@
       "archived": false,
       "stars": 2,
       "forks": 1,
-      "downloads": 51,
+      "downloads": 52,
       "latest": {
         "tag": "v0.3.0",
         "date": "2026-11-19"
@@ -128,7 +146,7 @@
           "tag": "v0.2.0",
           "date": "2026-11-15",
           "prerelease": false,
-          "downloads": 4
+          "downloads": 5
         },
         {
           "tag": "v0.1.0",

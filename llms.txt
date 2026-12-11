@@ -1,18 +1,19 @@
 # Antonio Mancini's open-source projects
 
-> Free, open-source apps and tools by Antonio Mancini (github.com/antomanc). The Android apps are local-first: no account, no ads, no tracking. Numbers updated 2026-12-10.
+> Free, open-source apps and tools by Antonio Mancini (github.com/antomanc). The Android apps are local-first: no account, no ads, no tracking. Numbers updated 2026-12-11.
 
 ## kateki (Android app)
 Calorie and macro tracker: the AI splits the meal, the numbers come from food tables.
 - Source: https://github.com/antomanc/kateki
-- Latest release: v1.2.0 (2026-12-10), https://github.com/antomanc/kateki/releases/latest
-- 42 downloads, 1 stars
+- Website: https://kateki.antomanc.com
+- Latest release: v1.3.2 (2026-12-11), https://github.com/antomanc/kateki/releases/latest
+- 61 downloads, 1 stars
 
 ## ameki (Android app)
 Weather for your home screen: Material You widgets, Open-Meteo, no Google services.
 - Source: https://github.com/antomanc/ameki
 - Latest release: v0.3.0 (2026-11-19), https://github.com/antomanc/ameki/releases/latest
-- 51 downloads, 2 stars
+- 52 downloads, 2 stars
 
 ## tameki (Android app)
 Expenses and subscriptions, offline: shows what is left to spend and what to cut.
