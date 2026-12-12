@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T22:01:05.176Z",
+  "generated": "2026-12-12T20:48:20.251Z",
   "owner": "antomanc",
   "repos": [
     {
@@ -9,9 +9,9 @@
       "url": "https://github.com/antomanc/kateki",
       "homepage": "https://kateki.antomanc.com",
       "archived": false,
-      "stars": 1,
+      "stars": 2,
       "forks": 0,
-      "downloads": 61,
+      "downloads": 65,
       "latest": {
         "tag": "v1.3.2",
         "date": "2026-12-11"
@@ -21,7 +21,7 @@
           "tag": "v1.3.2",
           "date": "2026-12-11",
           "prerelease": false,
-          "downloads": 8
+          "downloads": 12
         },
         {
           "tag": "v1.3.1",
