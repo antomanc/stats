@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T20:48:20.251Z",
+  "generated": "2026-12-13T19:58:50.597Z",
   "owner": "antomanc",
   "repos": [
     {
@@ -9,19 +9,43 @@
       "url": "https://github.com/antomanc/kateki",
       "homepage": "https://kateki.antomanc.com",
       "archived": false,
-      "stars": 2,
+      "stars": 3,
       "forks": 0,
-      "downloads": 65,
+      "downloads": 92,
       "latest": {
-        "tag": "v1.3.2",
-        "date": "2026-12-11"
+        "tag": "v1.5.0",
+        "date": "2026-12-13"
       },
       "releases": [
+        {
+          "tag": "v1.5.0",
+          "date": "2026-12-13",
+          "prerelease": false,
+          "downloads": 9
+        },
+        {
+          "tag": "v1.4.0",
+          "date": "2026-12-13",
+          "prerelease": false,
+          "downloads": 8
+        },
+        {
+          "tag": "v1.4.0-beta.2",
+          "date": "2026-12-13",
+          "prerelease": true,
+          "downloads": 4
+        },
+        {
+          "tag": "v1.4.0-beta.1",
+          "date": "2026-12-13",
+          "prerelease": true,
+          "downloads": 4
+        },
         {
           "tag": "v1.3.2",
           "date": "2026-12-11",
           "prerelease": false,
-          "downloads": 12
+          "downloads": 14
         },
         {
           "tag": "v1.3.1",
@@ -118,17 +142,23 @@
       "archived": false,
       "stars": 2,
       "forks": 1,
-      "downloads": 52,
+      "downloads": 58,
       "latest": {
-        "tag": "v0.3.0",
-        "date": "2026-11-19"
+        "tag": "v0.4.0",
+        "date": "2026-12-13"
       },
       "releases": [
+        {
+          "tag": "v0.4.0",
+          "date": "2026-12-13",
+          "prerelease": false,
+          "downloads": 5
+        },
         {
           "tag": "v0.3.0",
           "date": "2026-11-19",
           "prerelease": false,
-          "downloads": 16
+          "downloads": 17
         },
         {
           "tag": "v0.2.2",
@@ -163,7 +193,7 @@
       "url": "https://github.com/antomanc/tameki",
       "homepage": "https://antomanc.github.io/tameki/",
       "archived": false,
-      "stars": 2,
+      "stars": 3,
       "forks": 2,
       "downloads": 26,
       "latest": {
@@ -210,7 +240,7 @@
       "url": "https://github.com/antomanc/TrainerBridge",
       "homepage": "https://antomanc.github.io/TrainerBridge/",
       "archived": false,
-      "stars": 2,
+      "stars": 3,
       "forks": 1,
       "downloads": 5,
       "latest": {
