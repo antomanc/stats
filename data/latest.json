@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T10:49:13.537Z",
+  "generated": "2026-12-20T10:52:45.814Z",
   "owner": "antomanc",
   "repos": [
     {
@@ -10,8 +10,8 @@
       "homepage": "https://kateki.antomanc.com",
       "archived": false,
       "stars": 6,
-      "forks": 0,
-      "downloads": 201,
+      "forks": 1,
+      "downloads": 203,
       "latest": {
         "tag": "v2.3.0",
         "date": "2026-12-17"
@@ -21,7 +21,7 @@
           "tag": "v2.3.0",
           "date": "2026-12-17",
           "prerelease": false,
-          "downloads": 14
+          "downloads": 16
         },
         {
           "tag": "v2.2.0",
@@ -238,7 +238,7 @@
       "archived": false,
       "stars": 3,
       "forks": 1,
-      "downloads": 60,
+      "downloads": 61,
       "latest": {
         "tag": "v0.4.0",
         "date": "2026-12-13"
@@ -248,7 +248,7 @@
           "tag": "v0.4.0",
           "date": "2026-12-13",
           "prerelease": false,
-          "downloads": 7
+          "downloads": 8
         },
         {
           "tag": "v0.3.0",
@@ -291,7 +291,7 @@
       "archived": false,
       "stars": 3,
       "forks": 2,
-      "downloads": 28,
+      "downloads": 31,
       "latest": {
         "tag": "v0.3.0",
         "date": "2026-12-06"
@@ -301,7 +301,7 @@
           "tag": "v0.3.0",
           "date": "2026-12-06",
           "prerelease": false,
-          "downloads": 7
+          "downloads": 10
         },
         {
           "tag": "v0.2.0",
@@ -393,7 +393,7 @@
       "archived": true,
       "stars": 39,
       "forks": 9,
-      "downloads": 669,
+      "downloads": 670,
       "latest": {
         "tag": "v1.2.0",
         "date": "2025-01-21"
@@ -403,7 +403,7 @@
           "tag": "v1.2.0",
           "date": "2025-01-21",
           "prerelease": false,
-          "downloads": 520
+          "downloads": 521
         },
         {
           "tag": "V1.1.0",
