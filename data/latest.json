@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T10:52:45.814Z",
+  "generated": "2026-12-21T13:03:57.844Z",
   "owner": "antomanc",
   "repos": [
     {
@@ -11,143 +11,161 @@
       "archived": false,
       "stars": 6,
       "forks": 1,
-      "downloads": 203,
+      "downloads": 254,
       "latest": {
-        "tag": "v2.3.0",
-        "date": "2026-12-17"
+        "tag": "v2.5.1",
+        "date": "2026-12-21"
       },
       "releases": [
+        {
+          "tag": "v2.5.1",
+          "date": "2026-12-21",
+          "prerelease": false,
+          "downloads": 4
+        },
+        {
+          "tag": "v2.5.0",
+          "date": "2026-12-20",
+          "prerelease": false,
+          "downloads": 17
+        },
+        {
+          "tag": "v2.4.0",
+          "date": "2026-12-20",
+          "prerelease": false,
+          "downloads": 5
+        },
         {
           "tag": "v2.3.0",
           "date": "2026-12-17",
           "prerelease": false,
-          "downloads": 16
+          "downloads": 19
         },
         {
           "tag": "v2.2.0",
           "date": "2026-12-17",
           "prerelease": false,
-          "downloads": 10
+          "downloads": 11
         },
         {
           "tag": "v2.1.0",
           "date": "2026-12-17",
           "prerelease": false,
-          "downloads": 10
+          "downloads": 11
         },
         {
           "tag": "v2.0.1",
           "date": "2026-12-16",
           "prerelease": false,
-          "downloads": 13
+          "downloads": 14
         },
         {
           "tag": "v2.0.0",
           "date": "2026-12-16",
           "prerelease": false,
-          "downloads": 4
+          "downloads": 5
         },
         {
           "tag": "v2.0.0-beta.6",
           "date": "2026-12-16",
           "prerelease": true,
-          "downloads": 3
+          "downloads": 4
         },
         {
           "tag": "v2.0.0-beta.5",
           "date": "2026-12-16",
           "prerelease": true,
-          "downloads": 3
+          "downloads": 4
         },
         {
           "tag": "v2.0.0-beta.4",
           "date": "2026-12-16",
           "prerelease": true,
-          "downloads": 6
+          "downloads": 7
         },
         {
           "tag": "v2.0.0-beta.3",
           "date": "2026-12-16",
           "prerelease": true,
-          "downloads": 6
+          "downloads": 7
         },
         {
           "tag": "v2.0.0-beta.2",
           "date": "2026-12-16",
           "prerelease": true,
-          "downloads": 3
+          "downloads": 4
         },
         {
           "tag": "v2.0.0-beta.1",
           "date": "2026-12-16",
           "prerelease": true,
-          "downloads": 2
+          "downloads": 3
         },
         {
           "tag": "v1.9.0",
           "date": "2026-12-16",
           "prerelease": false,
-          "downloads": 6
+          "downloads": 7
         },
         {
           "tag": "v1.8.0",
           "date": "2026-12-15",
           "prerelease": false,
-          "downloads": 6
+          "downloads": 7
         },
         {
           "tag": "v1.7.1",
           "date": "2026-12-14",
           "prerelease": false,
-          "downloads": 7
+          "downloads": 8
         },
         {
           "tag": "v1.7.0",
           "date": "2026-12-14",
           "prerelease": false,
-          "downloads": 7
+          "downloads": 9
         },
         {
           "tag": "v1.6.0",
           "date": "2026-12-14",
           "prerelease": false,
-          "downloads": 8
+          "downloads": 9
         },
         {
           "tag": "v1.5.0",
           "date": "2026-12-13",
           "prerelease": false,
-          "downloads": 10
+          "downloads": 11
         },
         {
           "tag": "v1.4.0",
           "date": "2026-12-13",
           "prerelease": false,
-          "downloads": 8
+          "downloads": 9
         },
         {
           "tag": "v1.4.0-beta.2",
           "date": "2026-12-13",
           "prerelease": true,
-          "downloads": 4
+          "downloads": 5
         },
         {
           "tag": "v1.4.0-beta.1",
           "date": "2026-12-13",
           "prerelease": true,
-          "downloads": 4
+          "downloads": 5
         },
         {
           "tag": "v1.3.2",
           "date": "2026-12-11",
           "prerelease": false,
-          "downloads": 14
+          "downloads": 15
         },
         {
           "tag": "v1.3.1",
           "date": "2026-12-11",
           "prerelease": false,
-          "downloads": 7
+          "downloads": 8
         },
         {
           "tag": "v1.3.0",
@@ -291,7 +309,7 @@
       "archived": false,
       "stars": 3,
       "forks": 2,
-      "downloads": 31,
+      "downloads": 32,
       "latest": {
         "tag": "v0.3.0",
         "date": "2026-12-06"
@@ -301,7 +319,7 @@
           "tag": "v0.3.0",
           "date": "2026-12-06",
           "prerelease": false,
-          "downloads": 10
+          "downloads": 11
         },
         {
           "tag": "v0.2.0",
