@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T12:44:42.776Z",
+  "generated": "2026-12-23T12:23:06.788Z",
   "owner": "antomanc",
   "repos": [
     {
@@ -11,7 +11,7 @@
       "archived": false,
       "stars": 6,
       "forks": 1,
-      "downloads": 267,
+      "downloads": 269,
       "latest": {
         "tag": "v2.5.2",
         "date": "2026-12-21"
@@ -21,7 +21,7 @@
           "tag": "v2.5.2",
           "date": "2026-12-21",
           "prerelease": false,
-          "downloads": 10
+          "downloads": 12
         },
         {
           "tag": "v2.5.1",
