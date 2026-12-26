@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T12:17:38.228Z",
+  "generated": "2026-12-26T11:43:50.544Z",
   "owner": "antomanc",
   "repos": [
     {
@@ -11,17 +11,29 @@
       "archived": false,
       "stars": 6,
       "forks": 1,
-      "downloads": 277,
+      "downloads": 287,
       "latest": {
-        "tag": "v2.5.2",
-        "date": "2026-12-21"
+        "tag": "v2.6.0",
+        "date": "2026-12-26"
       },
       "releases": [
+        {
+          "tag": "v2.6.0",
+          "date": "2026-12-26",
+          "prerelease": false,
+          "downloads": 4
+        },
+        {
+          "tag": "v2.5.3",
+          "date": "2026-12-25",
+          "prerelease": false,
+          "downloads": 5
+        },
         {
           "tag": "v2.5.2",
           "date": "2026-12-21",
           "prerelease": false,
-          "downloads": 20
+          "downloads": 21
         },
         {
           "tag": "v2.5.1",
@@ -262,7 +274,7 @@
       "archived": false,
       "stars": 3,
       "forks": 1,
-      "downloads": 64,
+      "downloads": 69,
       "latest": {
         "tag": "v0.4.0",
         "date": "2026-12-13"
@@ -272,25 +284,25 @@
           "tag": "v0.4.0",
           "date": "2026-12-13",
           "prerelease": false,
-          "downloads": 11
+          "downloads": 12
         },
         {
           "tag": "v0.3.0",
           "date": "2026-11-19",
           "prerelease": false,
-          "downloads": 17
+          "downloads": 18
         },
         {
           "tag": "v0.2.2",
           "date": "2026-11-17",
           "prerelease": false,
-          "downloads": 8
+          "downloads": 9
         },
         {
           "tag": "v0.2.1",
           "date": "2026-11-15",
           "prerelease": false,
-          "downloads": 14
+          "downloads": 16
         },
         {
           "tag": "v0.2.0",
