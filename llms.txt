@@ -1,26 +1,26 @@
 # Antonio Mancini's open-source projects
 
-> Free, open-source apps and tools by Antonio Mancini (github.com/antomanc). The Android apps are local-first: no account, no ads, no tracking. Numbers updated 2026-12-27.
+> Free, open-source apps and tools by Antonio Mancini (github.com/antomanc). The Android apps are local-first: no account, no ads, no tracking. Numbers updated 2026-12-28.
 
 ## kateki (Android app)
 Calorie and macro tracker: the AI splits the meal, the numbers come from food tables.
 - Source: https://github.com/antomanc/kateki
 - Website: https://kateki.antomanc.com
 - Latest release: v2.6.0 (2026-12-26), https://github.com/antomanc/kateki/releases/latest
-- 300 downloads, 7 stars
+- 310 downloads, 7 stars
 
 ## ameki (Android app)
 Weather for your home screen: Material You widgets, Open-Meteo, no Google services.
 - Source: https://github.com/antomanc/ameki
 - Latest release: v0.4.0 (2026-12-13), https://github.com/antomanc/ameki/releases/latest
-- 69 downloads, 3 stars
+- 70 downloads, 3 stars
 
 ## tameki (Android app)
 Expenses and subscriptions, offline: shows what is left to spend and what to cut.
 - Source: https://github.com/antomanc/tameki
 - Website: https://antomanc.github.io/tameki/
 - Latest release: v0.3.0 (2026-12-06), https://github.com/antomanc/tameki/releases/latest
-- 41 downloads, 3 stars
+- 44 downloads, 3 stars
 
 ## TrainerBridge (ESP32 firmware)
 Use Zwift or MyWhoosh and a Garmin on the same single-connection smart trainer.
@@ -44,7 +44,7 @@ The predecessor of Kateki.
 - Source: https://github.com/antomanc/simple-calorie-tracker
 - Website: https://github.com/antomanc/kateki
 - Latest release: v1.2.0 (2025-01-21), https://github.com/antomanc/simple-calorie-tracker/releases/latest
-- 670 downloads, 39 stars
+- 671 downloads, 39 stars
 
 ## Data
 - https://antomanc.github.io/stats/data/latest.json

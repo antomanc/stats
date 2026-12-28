@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T11:51:21.184Z",
+  "generated": "2026-12-28T14:25:05.381Z",
   "owner": "antomanc",
   "repos": [
     {
@@ -11,7 +11,7 @@
       "archived": false,
       "stars": 7,
       "forks": 1,
-      "downloads": 300,
+      "downloads": 310,
       "latest": {
         "tag": "v2.6.0",
         "date": "2026-12-26"
@@ -21,7 +21,7 @@
           "tag": "v2.6.0",
           "date": "2026-12-26",
           "prerelease": false,
-          "downloads": 11
+          "downloads": 17
         },
         {
           "tag": "v2.5.3",
@@ -33,7 +33,7 @@
           "tag": "v2.5.2",
           "date": "2026-12-21",
           "prerelease": false,
-          "downloads": 22
+          "downloads": 23
         },
         {
           "tag": "v2.5.1",
@@ -45,7 +45,7 @@
           "tag": "v2.5.0",
           "date": "2026-12-20",
           "prerelease": false,
-          "downloads": 18
+          "downloads": 19
         },
         {
           "tag": "v2.4.0",
@@ -69,7 +69,7 @@
           "tag": "v2.1.0",
           "date": "2026-12-17",
           "prerelease": false,
-          "downloads": 11
+          "downloads": 12
         },
         {
           "tag": "v2.0.1",
@@ -81,7 +81,7 @@
           "tag": "v2.0.0",
           "date": "2026-12-16",
           "prerelease": false,
-          "downloads": 5
+          "downloads": 6
         },
         {
           "tag": "v2.0.0-beta.6",
@@ -274,7 +274,7 @@
       "archived": false,
       "stars": 3,
       "forks": 1,
-      "downloads": 69,
+      "downloads": 70,
       "latest": {
         "tag": "v0.4.0",
         "date": "2026-12-13"
@@ -284,7 +284,7 @@
           "tag": "v0.4.0",
           "date": "2026-12-13",
           "prerelease": false,
-          "downloads": 12
+          "downloads": 13
         },
         {
           "tag": "v0.3.0",
@@ -327,7 +327,7 @@
       "archived": false,
       "stars": 3,
       "forks": 2,
-      "downloads": 41,
+      "downloads": 44,
       "latest": {
         "tag": "v0.3.0",
         "date": "2026-12-06"
@@ -337,7 +337,7 @@
           "tag": "v0.3.0",
           "date": "2026-12-06",
           "prerelease": false,
-          "downloads": 20
+          "downloads": 23
         },
         {
           "tag": "v0.2.0",
@@ -429,7 +429,7 @@
       "archived": true,
       "stars": 39,
       "forks": 9,
-      "downloads": 670,
+      "downloads": 671,
       "latest": {
         "tag": "v1.2.0",
         "date": "2025-01-21"
@@ -439,7 +439,7 @@
           "tag": "v1.2.0",
           "date": "2025-01-21",
           "prerelease": false,
-          "downloads": 521
+          "downloads": 522
         },
         {
           "tag": "V1.1.0",

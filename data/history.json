@@ -125,6 +125,12 @@
    "stars": 7,
    "forks": 1,
    "downloads": 300
+  },
+  {
+   "date": "2026-12-28",
+   "stars": 7,
+   "forks": 1,
+   "downloads": 310
   }
  ],
  "ameki": [
@@ -253,6 +259,12 @@
    "stars": 3,
    "forks": 1,
    "downloads": 69
+  },
+  {
+   "date": "2026-12-28",
+   "stars": 3,
+   "forks": 1,
+   "downloads": 70
   }
  ],
  "tameki": [
@@ -381,6 +393,12 @@
    "stars": 3,
    "forks": 2,
    "downloads": 41
+  },
+  {
+   "date": "2026-12-28",
+   "stars": 3,
+   "forks": 2,
+   "downloads": 44
   }
  ],
  "TrainerBridge": [
@@ -506,6 +524,12 @@
   },
   {
    "date": "2026-12-27",
+   "stars": 3,
+   "forks": 1,
+   "downloads": 8
+  },
+  {
+   "date": "2026-12-28",
    "stars": 3,
    "forks": 1,
    "downloads": 8
@@ -637,6 +661,12 @@
    "stars": 1,
    "forks": 0,
    "downloads": 0
+  },
+  {
+   "date": "2026-12-28",
+   "stars": 1,
+   "forks": 0,
+   "downloads": 0
   }
  ],
  "scalebridge": [
@@ -762,6 +792,12 @@
   },
   {
    "date": "2026-12-27",
+   "stars": 1,
+   "forks": 0,
+   "downloads": 0
+  },
+  {
+   "date": "2026-12-28",
    "stars": 1,
    "forks": 0,
    "downloads": 0
@@ -893,6 +929,12 @@
    "stars": 39,
    "forks": 9,
    "downloads": 670
+  },
+  {
+   "date": "2026-12-28",
+   "stars": 39,
+   "forks": 9,
+   "downloads": 671
   }
  ]
 }
