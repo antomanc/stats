@@ -1,13 +1,13 @@
 # Antonio Mancini's open-source projects
 
-> Free, open-source apps and tools by Antonio Mancini (github.com/antomanc). The Android apps are local-first: no account, no ads, no tracking. Numbers updated 2026-12-28.
+> Free, open-source apps and tools by Antonio Mancini (github.com/antomanc). The Android apps are local-first: no account, no ads, no tracking. Numbers updated 2026-12-29.
 
 ## kateki (Android app)
 Calorie and macro tracker: the AI splits the meal, the numbers come from food tables.
 - Source: https://github.com/antomanc/kateki
 - Website: https://kateki.antomanc.com
 - Latest release: v2.6.0 (2026-12-26), https://github.com/antomanc/kateki/releases/latest
-- 310 downloads, 7 stars
+- 316 downloads, 7 stars
 
 ## ameki (Android app)
 Weather for your home screen: Material You widgets, Open-Meteo, no Google services.
@@ -27,7 +27,7 @@ Use Zwift or MyWhoosh and a Garmin on the same single-connection smart trainer.
 - Source: https://github.com/antomanc/TrainerBridge
 - Website: https://antomanc.github.io/TrainerBridge/
 - Latest release: v0.2.0 (2026-12-15), https://github.com/antomanc/TrainerBridge/releases/latest
-- 8 downloads, 3 stars
+- 9 downloads, 4 stars
 
 ## remote-dictation (Android app)
 Offline push-to-talk dictation from the Fire TV remote.
