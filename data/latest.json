@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T13:36:16.844Z",
+  "generated": "2026-12-30T12:53:35.979Z",
   "owner": "antomanc",
   "repos": [
     {
@@ -11,7 +11,7 @@
       "archived": false,
       "stars": 7,
       "forks": 1,
-      "downloads": 316,
+      "downloads": 318,
       "latest": {
         "tag": "v2.6.0",
         "date": "2026-12-26"
@@ -21,7 +21,7 @@
           "tag": "v2.6.0",
           "date": "2026-12-26",
           "prerelease": false,
-          "downloads": 17
+          "downloads": 19
         },
         {
           "tag": "v2.5.3",
@@ -274,7 +274,7 @@
       "archived": false,
       "stars": 3,
       "forks": 1,
-      "downloads": 70,
+      "downloads": 72,
       "latest": {
         "tag": "v0.4.0",
         "date": "2026-12-13"
@@ -284,7 +284,7 @@
           "tag": "v0.4.0",
           "date": "2026-12-13",
           "prerelease": false,
-          "downloads": 13
+          "downloads": 15
         },
         {
           "tag": "v0.3.0",
@@ -373,18 +373,24 @@
       "homepage": "https://antomanc.github.io/TrainerBridge/",
       "archived": false,
       "stars": 4,
-      "forks": 1,
-      "downloads": 9,
+      "forks": 2,
+      "downloads": 12,
       "latest": {
-        "tag": "v0.2.0",
-        "date": "2026-12-15"
+        "tag": "v0.2.1",
+        "date": "2026-12-30"
       },
       "releases": [
+        {
+          "tag": "v0.2.1",
+          "date": "2026-12-30",
+          "prerelease": true,
+          "downloads": 2
+        },
         {
           "tag": "v0.2.0",
           "date": "2026-12-15",
           "prerelease": true,
-          "downloads": 3
+          "downloads": 4
         },
         {
           "tag": "v0.1.0",
