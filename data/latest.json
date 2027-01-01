@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T13:11:23.264Z",
+  "generated": "2027-01-01T13:43:01.848Z",
   "owner": "antomanc",
   "repos": [
     {
@@ -9,9 +9,9 @@
       "url": "https://github.com/antomanc/kateki",
       "homepage": "https://kateki.antomanc.com",
       "archived": false,
-      "stars": 7,
+      "stars": 8,
       "forks": 1,
-      "downloads": 320,
+      "downloads": 325,
       "latest": {
         "tag": "v2.6.0",
         "date": "2026-12-26"
@@ -21,7 +21,7 @@
           "tag": "v2.6.0",
           "date": "2026-12-26",
           "prerelease": false,
-          "downloads": 21
+          "downloads": 26
         },
         {
           "tag": "v2.5.3",
@@ -274,7 +274,7 @@
       "archived": false,
       "stars": 3,
       "forks": 1,
-      "downloads": 73,
+      "downloads": 74,
       "latest": {
         "tag": "v0.4.0",
         "date": "2026-12-13"
@@ -284,7 +284,7 @@
           "tag": "v0.4.0",
           "date": "2026-12-13",
           "prerelease": false,
-          "downloads": 16
+          "downloads": 17
         },
         {
           "tag": "v0.3.0",
@@ -374,7 +374,7 @@
       "archived": false,
       "stars": 4,
       "forks": 2,
-      "downloads": 12,
+      "downloads": 13,
       "latest": {
         "tag": "v0.2.1",
         "date": "2026-12-30"
@@ -396,7 +396,7 @@
           "tag": "v0.1.0",
           "date": "2026-12-02",
           "prerelease": true,
-          "downloads": 6
+          "downloads": 7
         }
       ]
     },
